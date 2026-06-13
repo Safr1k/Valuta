@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Конвертер валют"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Сумма для конвертации -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Сумма:"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/et_amount"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Введите сумму"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Исходная валюта -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Из валюты:"
+            android:layout_marginTop="16dp"
+            android:textSize="16sp"/>
+
+        <!-- Целевая валюта -->
+        <Spinner
+            android:id="@+id/spinner_from"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="В валюту:"
+            android:layout_marginTop="16dp"
+            android:textSize="16sp"/>
+
+        <Spinner
+            android:id="@+id/spinner_to"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Курсы валют -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Курсы валют (относительно рубля):"
+            android:layout_marginTop="24dp"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 USD = ? RUB"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/et_usd_rate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Курс USD"
+            android:inputType="numberDecimal"
+            android:text="92.50"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 EUR = ? RUB"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/et_eur_rate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Курс EUR"
+            android:inputType="numberDecimal"
+            android:text="101.20"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Кнопка -->
+        <Button
+            android:id="@+id/btn_convert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Конвертировать"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Сообщение об ошибке -->
+        <TextView
+            android:id="@+id/tv_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FF0000"
+            android:visibility="gone"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Результат -->
+        <TextView
+            android:id="@+id/tv_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Результат: 0.00"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/tv_conversion_path"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:gravity="center"/>
+
+    </LinearLayout>
+</ScrollView>
